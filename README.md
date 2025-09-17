@@ -49,7 +49,7 @@
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header&text=🛠️%20Технологический%20стек&fontSize=30&fontAlignY=40" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3B82F6&height=120&section=header&text=🛠️%20Технологический%20стек&fontSize=30&fontColor=ffffff&fontAlignY=25" />
 </p>
 
 
@@ -73,10 +73,11 @@
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header&text=📊%20Статистика%20GitHub&fontSize=30&fontAlignY=40" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3B82F6&height=120&section=footer&reversal=true&text=📊%20Статистика%20GitHub&fontSize=30&fontColor=ffffff&fontAlignY=80" />
 </p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=slavakyrlan&theme=dark)
+![GitHub Streak](https://streak-stats.demolab.com/?user=slavakyrlan&theme=dark&background=000000&border=1E2B5C&dates=3B82F6&fire=3B82F6&ring=3B82F6&currStreakLabel=60A5FA)
+![Slava's GitHub stats](https://github-readme-stats.vercel.app/api?username=slavakyrlan&count_private=true&show_icons=true&bg_color=000000&title_color=3B82F6&text_color=60A5FA&icon_color=3B82F6&hide_border=true)
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=slavakyrlan&theme=github-dark)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slavakyrlan&theme=github_dark)
 
