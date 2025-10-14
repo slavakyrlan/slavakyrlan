@@ -35,7 +35,7 @@
 | [Новостной сайт](https://github.com/slavakyrlan/Django-website)                      | Django                                       | Полнофункциональный новостной портал с административной панелью |
 | [The snake](https://github.com/slavakyrlan/the_snake)                                | PyGame                                       | Классическая игра "Змейка"               |
 | [Блогикум](https://github.com/slavakyrlan/django_sprint4)                            | Django                                       | Платформа для ведения блогов с системой комментариев            |
-| [Django testing](https://github.com/yourusername/django-testing)                     | Django, pytest, unittest                     | Примеры тестирования Django-приложений                          |
+| [Django testing](https://github.com/slavakyrlan/django-testing)                     | Django, pytest, unittest                     | Примеры тестирования Django-приложений                          |
 | [API для Yatube](https://github.com/slavakyrlan/django_testing)                      | Django, DRF, pytest                          | REST API для социальной сети блогов                             |
 | [Финальный проект "API для Yatube"](https://github.com/slavakyrlan/api_final_yatube) | Django, DRF, SimpleJWT, pytest               | Улучшенная версия API с JWT-аутентификацией                     |
 | [FinancialManagerBot](https://github.com/slavakyrlan/FinancialManagerBot)            | python-telegram-bot, matplotlib, pandas, SQL | Телеграм-бот для учета личных финансов                          |
